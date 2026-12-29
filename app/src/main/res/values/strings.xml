@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">俄羅斯方塊 闖關版</string>
+    <string name="subtitle_level_select">觸控滑動與虛擬按鍵雙模式 · 依難度自由擴充關卡</string>
+    <string name="btn_add_level">＋ 依難度新增關卡</string>
+    <string name="label_unlock_all">全部解鎖</string>
+    <string name="label_sound">音效</string>
+    <string name="label_next">下一個</string>
+    <string name="label_hold">暫存</string>
+    <string name="label_score">分數</string>
+    <string name="label_lines">消除行數</string>
+    <string name="label_time">剩餘時間</string>
+    <string name="hint_touch_controls">面板手勢：左右滑動移動 · 點擊旋轉 · 下滑加速 · 快滑直落 · 上滑暫存</string>
+    <string name="status_paused">遊戲暫停</string>
+    <string name="btn_resume">繼續遊戲</string>
+    <string name="btn_restart">重新挑戰</string>
+    <string name="btn_next_level">前往下一關</string>
+    <string name="btn_back_levels">返回關卡列表</string>
+</resources>

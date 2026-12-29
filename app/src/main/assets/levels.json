@@ -1,0 +1,124 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "新手啟程",
+      "description": "熟悉觸控滑動與旋轉，輕鬆消除 6 行過關。",
+      "difficulty": "EASY",
+      "targetLines": 6,
+      "dropIntervalMs": 900,
+      "initialObstacleRows": 0,
+      "garbageIntervalSec": 0,
+      "timeLimitSec": 0,
+      "showGhostPiece": true
+    },
+    {
+      "id": 2,
+      "name": "初探障礙",
+      "description": "底部出現 1 層障礙方塊，善用缺口消除 8 行。",
+      "difficulty": "EASY",
+      "targetLines": 8,
+      "dropIntervalMs": 800,
+      "initialObstacleRows": 1,
+      "garbageIntervalSec": 0,
+      "timeLimitSec": 0,
+      "showGhostPiece": true
+    },
+    {
+      "id": 3,
+      "name": "雙層考驗",
+      "description": "下落速度加快，底部配置 2 層隨機障礙。",
+      "difficulty": "EASY",
+      "targetLines": 10,
+      "dropIntervalMs": 700,
+      "initialObstacleRows": 2,
+      "garbageIntervalSec": 0,
+      "timeLimitSec": 0,
+      "showGhostPiece": true
+    },
+    {
+      "id": 4,
+      "name": "限時衝刺",
+      "description": "在 180 秒內突破 2 層障礙，完成 12 行消除。",
+      "difficulty": "NORMAL",
+      "targetLines": 12,
+      "dropIntervalMs": 600,
+      "initialObstacleRows": 2,
+      "garbageIntervalSec": 0,
+      "timeLimitSec": 180,
+      "showGhostPiece": true
+    },
+    {
+      "id": 5,
+      "name": "地層抬升",
+      "description": "每 26 秒底部上升 1 行垃圾方塊，保持堆疊低度！",
+      "difficulty": "NORMAL",
+      "targetLines": 14,
+      "dropIntervalMs": 520,
+      "initialObstacleRows": 1,
+      "garbageIntervalSec": 26,
+      "timeLimitSec": 0,
+      "showGhostPiece": true
+    },
+    {
+      "id": 6,
+      "name": "高牆迷陣",
+      "description": "面對 3 層初始高牆，在 180 秒內消除 15 行。",
+      "difficulty": "NORMAL",
+      "targetLines": 15,
+      "dropIntervalMs": 460,
+      "initialObstacleRows": 3,
+      "garbageIntervalSec": 0,
+      "timeLimitSec": 180,
+      "showGhostPiece": true
+    },
+    {
+      "id": 7,
+      "name": "疾風驟雨",
+      "description": "方塊高速墜落，且每 22 秒底部抬升垃圾行。",
+      "difficulty": "HARD",
+      "targetLines": 18,
+      "dropIntervalMs": 380,
+      "initialObstacleRows": 2,
+      "garbageIntervalSec": 22,
+      "timeLimitSec": 0,
+      "showGhostPiece": true
+    },
+    {
+      "id": 8,
+      "name": "盲降試煉",
+      "description": "關閉落點虛影提示，靠眼力與手感消除 18 行。",
+      "difficulty": "HARD",
+      "targetLines": 18,
+      "dropIntervalMs": 330,
+      "initialObstacleRows": 3,
+      "garbageIntervalSec": 0,
+      "timeLimitSec": 200,
+      "showGhostPiece": false
+    },
+    {
+      "id": 9,
+      "name": "深淵壓迫",
+      "description": "4 層初始障礙加上每 18 秒上升垃圾行，限時 210 秒！",
+      "difficulty": "EXPERT",
+      "targetLines": 20,
+      "dropIntervalMs": 270,
+      "initialObstacleRows": 4,
+      "garbageIntervalSec": 18,
+      "timeLimitSec": 210,
+      "showGhostPiece": true
+    },
+    {
+      "id": 10,
+      "name": "終極宗師",
+      "description": "無落點虛影、極速下落與持續抬升，挑戰消除 25 行！",
+      "difficulty": "MASTER",
+      "targetLines": 25,
+      "dropIntervalMs": 210,
+      "initialObstacleRows": 4,
+      "garbageIntervalSec": 15,
+      "timeLimitSec": 240,
+      "showGhostPiece": false
+    }
+  ]
+}
